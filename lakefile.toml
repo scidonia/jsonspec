@@ -1,0 +1,7 @@
+name = "jsonspec"
+version = "0.1.0"
+defaultTargets = ["JsonSpec"]
+
+[[lean_lib]]
+name = "JsonSpec"
+globs = ["JsonSpec", "JsonSpec.*"]

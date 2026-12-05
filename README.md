@@ -86,3 +86,7 @@ vocabulary and the conformance contract.  It deliberately does not contain:
 Those are implementation and consumer obligations.  `ROADMAP.md` records the
 remaining specification-side items, including the equivalence between the
 strict reading and the decomposed `RfcText ∧ Policy` presentation.
+
+## License
+
+Apache License 2.0.  See [LICENSE](LICENSE) and [NOTICE](NOTICE).
